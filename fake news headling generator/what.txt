@@ -1,0 +1,22 @@
+what?
+fake + funny headline fake
+using list of words 
+
+how?
+subject - who or what
+action - what are the doing
+objects/ places - where and with what
+eg - sharukh khan spotted riding buffalo near india gate
+
+we will sumup all things and make one sentance
+ask user to make more headling yes then do , or no 
+
+concepts used -
+list 
+random.choice
+print()
+input()
+while loop
+f - string
+string concatenation
+
